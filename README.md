@@ -79,9 +79,9 @@ Ensure the following tools are installed on your system:
 
 `cd ../Lunar-Mining/build/`
 
-`conan install .. --build=missing -s build_type=Debug --output-folder=.`
+`conan install .. --build=missing -s build_type=Debug`
 
-`cmake .. -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Debug`
+`cmake .. -DCMAKE_TOOLCHAIN_FILE=generators/conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Debug`
 
 `cmake --build .`
 
